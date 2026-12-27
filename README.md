@@ -3,7 +3,7 @@ My first computational neuroscience project.
 
 ## [Study notebooks and Python exercises](melearns%20megrows/)
 
-These are my working notes from learning Python, pandas and machine learning. The folder includes guided exercises, homework, experiments and unfinished notes. Some exercises were developed with ChatGPT assistance.
+These are my working notes from learning Python, pandas and machine learning. The folder includes guided exercises, homework, experiments and unfinished notes. Some exercises were developed with ChatGPT assistance. My raw, personal, and unfiltered learning journey. Occasionally frustrated, consistently curious...
 
 - [Day 1 · Python basics](melearns%20megrows/day1.py)
 - [Day 5 · pandas](melearns%20megrows/day5-pandas.ipynb)
