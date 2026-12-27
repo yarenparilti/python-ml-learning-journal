@@ -63,7 +63,7 @@ print(patient) # {'id': 'P01', 'risk': 'High'}
 #   x = function(...)        → function'ı ÇALIŞTIRDIM
 #                           + return ettiği şeyi x'e koydum
 
-# Enough for today, I'm sick as fuckkk//: 
+# Enough for today, I'm sooo sick//: 
 
 
 print("Analyzed tumor", analyze_patient)

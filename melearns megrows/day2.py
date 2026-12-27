@@ -181,7 +181,7 @@ print(sizes) #[21, 15, 10, 8, 6]
 
 ## while & break
 
-#this shit gives you 1 2 3 4 5:
+#this gives you 1 2 3 4 5:
 x = 1
 while x <= 10:
     print(x)
@@ -190,7 +190,7 @@ while x <= 10:
         break
 
     x += 1 
-#and this shit gives you 1 2 3 4:
+#and this gives you 1 2 3 4:
 x = 1
 while x <= 10:
     if x == 5:

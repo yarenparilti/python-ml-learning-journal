@@ -162,10 +162,10 @@ def tumor_risk(size):
 
 print(tumor_risk(12))
 
-#LEN: STRING VE LIST AYRIMI. FOR THE LAST FUCKING TIME.
+#LEN: STRING VE LIST AYRIMI. FOR THE LAST TIME.
 
 genes = (["TP53", "EGFR", "PTEN", "BRCA1"])
-print(len(genes[len(genes)-1])) #BRCA1])) # HELLFUCKINGYEAHH
+print(len(genes[len(genes)-1])) #BRCA1])) # OHYEAHH
 
 
 
