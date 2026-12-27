@@ -1,0 +1,29 @@
+id,gene,tumor_size,stage,treatment,survived
+P001,BRCA1,2.4,I,Drug-A,Yes
+P002, brca1,4.8,II,drug-a,Yes
+P003,BRCA-1,7.1,III,Drug-B,No
+P004,TP53,3.2,II,Drug-B,Yes
+P005,tp53 ,8.5,IV, drug-b,No
+P006,TP-53,6.7,III,Drug-C,No
+P007,EGFR,1.9,I,Drug-A,Yes
+P008, egfr,5.4,II,Drug-C ,Yes
+P009,EG-FR,,III,drug-c,No
+P010,KRAS,9.2,IV,Drug-B,No
+P011,kras,4.1,II,Drug-A,Yes
+P012,KR-AS,6.0,,drug-a ,No
+P013,BRCA1,2.8,I,Drug-C,Yes
+P014,BRCA-1 ,7.6,III,Drug-B,No
+P015,TP53,,II,Drug-A,Yes
+P016, tp-53,10.1,IV,DRUG-C,No
+P017,EGFR,3.7,II,Drug-B,Yes
+P018,egfr ,5.9,III, drug-b ,No
+P019,KRAS,2.1,I,Drug-C,Yes
+P020,kr-as,8.8,IV,drug-c,No
+P021,BRCA1,4.5,II,Drug-A,Yes
+P022,TP-53,6.3,III,Drug-B,No
+P023, EG-FR,,I,DRUG-A,Yes
+P024,KRAS ,7.9,,Drug-C,No
+P025,brca-1,3.0,II, drug-a,Yes
+P026,tp53,5.2,III,Drug-B ,Yes
+P027,EGFR,9.6,IV,drug-c ,No
+P028, kr-as ,4.9,II,DRUG-B,Yes
