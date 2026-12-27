@@ -17,4 +17,4 @@ I used the [Allen Institute’s Education and Engagement materials](https://gith
 
 ## Data sources
 
-The Day 5 CSV is a practice dataset. The separate `diabetic_data.csv` file comes from Clore, J., Cios, K., DeShazo, J., & Strack, B. (2014). [Diabetes 130-US Hospitals for Years 1999–2008](https://doi.org/10.24432/C5230J). UCI Machine Learning Repository. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Shared unchanged.
+The Day 5 CSV is a synthetic practice dataset. The separate `diabetic_data.csv` file comes from Clore, J., Cios, K., DeShazo, J., & Strack, B. (2014). [Diabetes 130-US Hospitals for Years 1999–2008](https://doi.org/10.24432/C5230J). UCI Machine Learning Repository. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Shared unchanged.
